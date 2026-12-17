@@ -15,7 +15,7 @@
 - 📚 &nbsp;Reading books and eBooks
 - 🚲 &nbsp;Cycling, 🏃Jogging-Running, 🏂Snowboarding
 - 📺 &nbsp;Watching documentaries on Netflix *(but also black humor related things)*
-- 🧱 &nbsp;Building LEGO sets
+- 🧱 &nbsp;Building LEGO sets: watch my set collection on [BrickEconomy](https://www.brickeconomy.com/member/andreadevita99) and my LEGO Passport stamps collection on [BrickStoreStamps](https://brickstorestamps.com/profile/andrea-de-vita).
 
 <br>
 
