@@ -15,7 +15,7 @@
 - 📚 &nbsp;Leggo libri ed eBooks
 - 🚲 &nbsp;Pratico ciclismo su strada, 🏃Jogging-Running, 🏂Snowboarding
 - 📺 &nbsp;Guardo documentari su Netflix *(ma anche cose black humor)*
-- 🧱 &nbsp;Costruisco set LEGO
+- 🧱 &nbsp;Costruisco set LEGO: guarda la collezione dei miei set su [BrickEconomy](https://www.brickeconomy.com/member/andreadevita99) e anche la mia collezione di francobolli sul passaporto LEGO su [BrickStoreStamps](https://brickstorestamps.com/profile/andrea-de-vita).
 
 <br>
 
