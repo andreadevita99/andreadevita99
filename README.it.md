@@ -57,6 +57,6 @@
 
 <br>
 
-#### Guarda il mio portfolio: [<ins>🎓IT certifications</ins>](https://andreadevita99.github.io/IT-Certificates-Portfolio/).
+#### 📌 Guarda il mio portfolio: [<ins>🎓IT certifications</ins>](https://andreadevita99.github.io/IT-Certificates-Portfolio/) e visita il mio sito web -> [https://andreadevita.codes/](https://andreadevita.codes/)
 
 ###### 📫 &nbsp;Come contattarmi: &nbsp;[E-mail](mailto:info.devita.andrea@gmail.com) &nbsp;/&nbsp; [LinkedIn](https://www.linkedin.com/in/andrea-devita/) &nbsp;&nbsp;💬&nbsp; Social: &nbsp; [Instagram](https://www.instagram.com/andreadevita99/) &nbsp;/&nbsp; [Strava](https://www.strava.com/athletes/88713157?num_entries=10)
