@@ -1,6 +1,11 @@
 > ###### **🇺🇸English🇬🇧** | [🇮🇹Italiano🇮🇹](./README.it.md)
 
-### 👋 Hi, I'm ```<Andrea De Vita/>```
+### 👋 Hi, I'm ```</Andrea De Vita/>```
+> IPA: [anˈdrɛː.a de ˈviː.ta] - /anˈdrɛ.a de ˈvi.ta/
+>
+> DOB: **XXVI - I - MCMXCIX**
+> 
+> MOTTO: *生き甲斐*
 
 <br>
 
@@ -8,7 +13,7 @@
 - ⌨️ &nbsp;I'm a Front-end Dev & Web Designer | IT Support & Help Desk Specialist
 - 📍 &nbsp;based in 🇮🇹Milan... *(for now)*
 - 🚁 &nbsp;A1-A3 licensed drone pilot
-- 🩸 &nbsp;AVIS blood and plasma voulounteer donor
+- 🩸 &nbsp;AVIS blood and plasma voulounteer donor (**B+**)
 
 #### 🏝 In my own time, I like:
 - 🎧 &nbsp;Listening to music
