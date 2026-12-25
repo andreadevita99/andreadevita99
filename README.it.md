@@ -1,6 +1,11 @@
 ###### [🇺🇸English🇬🇧](./README.md) | **🇮🇹Italiano🇮🇹**
 
-### 👋 Ciao, sono ```<Andrea De Vita/>```
+### 👋 Ciao, sono ```</Andrea De Vita/>```
+> AFI: [anˈdrɛː.a de ˈviː.ta] - /anˈdrɛ.a de ˈvi.ta/
+>
+> DDN: **XXVI - I - MCMXCIX**
+> 
+> MOTTO: *生き甲斐*
 
 <br>
 
@@ -8,7 +13,7 @@
 - ⌨️ &nbsp;Sono un Front-end Dev & Web Designer | IT Support & Help Desk Specialist
 - 📍 &nbsp;con sede a 🇮🇹Milan... *(per ora)*
 - 🚁 &nbsp;pilota di droni con licenza A1-A3
-- 🩸 &nbsp;donatore volontario di sangue e plasma presso AVIS
+- 🩸 &nbsp;donatore volontario di sangue e plasma presso AVIS (**B+**)
 
 #### 🏝 Nel mio tempo libero:
 - 🎧 &nbsp;Ascolto musica
